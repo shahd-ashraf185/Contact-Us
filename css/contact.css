@@ -1,0 +1,90 @@
+header{
+    background-image:linear-gradient(rgba(0,0,0,.5) 0% 100%),url(../img/hero_bg_1.jpg);
+    min-height: 40vh;
+    background-size: cover;
+    background-position: center;
+}
+a{
+    text-decoration: none;
+}
+
+nav{
+    background-color: rgb(5, 45, 14);
+    position: fixed;
+    top: 25px;
+}
+#home{
+    min-height: 50vh;
+}
+#home .input{
+    width: 400px;
+    
+    border-radius: 25px;
+    
+   
+    font-size: 18px;
+}
+#home .btn{
+    background-color: rgb(5, 45, 14);
+    color: white;
+    border-radius: 15px;
+    border: none;
+    padding: 10px 30px;
+    font-size: 18px;  
+    transition: all .5s;
+ }
+ #home .btn:hover{
+        background-color: rgb(31, 112, 50);
+
+ }
+
+ 
+ .btn{
+    background-color: rgb(5, 45, 14);
+    color: white;
+    border-radius: 15px;
+    border: none;
+   
+    font-size: 18px;  
+    transition: all .5s;
+ }
+ .btn:hover{
+        background-color: rgb(31, 112, 50);
+
+ }
+
+ 
+ i:hover{
+    background-color: rgb(5, 45, 14)!important;
+    cursor: pointer;
+
+}
+nav .hov {
+  position: relative;
+  margin: 0 10px;
+  opacity: 0.8;
+  transition: color 0.3s ease-in-out;
+}
+
+nav .hov:hover {
+  color: #715b5d !important;
+  opacity: 1;
+}
+
+/* underline effect */
+nav .hov::after {
+  content: '';
+  width: 0%;
+  height: 3px;
+  background-color: #715b5d;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  opacity: 0;
+  transition: all 0.3s ease-in-out;
+}
+
+nav .hov:hover::after {
+  width: 100%;
+  opacity: 1;
+}
